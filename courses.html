@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <title>Courses — ElizMakeover Training</title>
+  <meta name="description" content="Hands-on training in Ghana: makeup, hair dressing &amp; styling, all types of braids, pony &amp; locs, wig making, nails &amp; pedicure, and phone photography, videography &amp; editing." />
+  <meta name="theme-color" content="#fdf9f6" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo-e.svg" />
+
+  <meta property="og:title" content="Courses — ElizMakeover Training" />
+  <meta property="og:description" content="Hands-on training in Ghana: makeup, hair dressing &amp; styling, all types of braids, pony &amp; locs, wig making, nails &amp; pedicure, and phone photography, videography &amp; editing." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://images.pexels.com/photos/6953600/pexels-photo-6953600.jpeg?auto=compress&cs=tinysrgb&w=1200" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+  <!-- ============================================================
+       NAVBAR
+       ============================================================ -->
+  <nav class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="ElizMakeover home">
+        <span class="logo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="logo-word">Eliz</span>
+        <span class="logo-tag">Makeover</span>
+      </a>
+
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="services.html">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="admissions.html">Admissions</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="nav-cta">
+        <a href="admissions.html#register" class="btn btn-primary">
+          Register Now
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Mobile navigation">
+    <div class="mobile-menu-head">
+      <a href="index.html" class="logo mobile-menu-logo" aria-label="ElizMakeover home">
+        <span class="logo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="logo-word">Eliz</span>
+        <span class="logo-tag">Makeover</span>
+      </a>
+      <button type="button" class="mobile-close" id="mobileClose" aria-label="Close menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
+    </div>
+    <a href="index.html" class="mobile-link">Home</a>
+    <a href="about.html" class="mobile-link">About</a>
+    <a href="courses.html" class="mobile-link">Courses</a>
+    <a href="services.html" class="mobile-link">Services</a>
+    <a href="gallery.html" class="mobile-link">Gallery</a>
+    <a href="admissions.html" class="mobile-link">Admissions</a>
+    <a href="contact.html" class="mobile-link">Contact</a>
+    <div class="mobile-divider"></div>
+    <a href="admissions.html#register" class="mobile-link mobile-cta">Register Now</a>
+    <div class="mobile-menu-foot">
+      <a href="tel:+233245078869">Call 024 507 8869</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.google.com/maps/dir/?api=1&amp;destination=5.638961%2C-0.262075" target="_blank" rel="noopener noreferrer">Directions</a>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       PAGE BANNER
+       ============================================================ -->
+  <section class="page-hero">
+    <div class="hero-bg">
+      <img src="https://images.pexels.com/photos/6953575/pexels-photo-6953575.jpeg?auto=compress&cs=tinysrgb&w=1920" alt="" loading="eager" fetchpriority="high" />
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="page-hero-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Courses</span></nav>
+      <h1>Training That Turns<br />Passion Into <em>Profit.</em></h1>
+      <p>Six practical programmes taught by working professionals. Pick one skill or combine several, and start earning with confidence.</p>
+    </div>
+  </section>
+
+  <div class="sticky-chips">
+    <div class="container">
+      <nav class="chip-nav" aria-label="Jump to course">
+        <a href="#makeup">Makeup</a>
+        <a href="#hair">Hair Dressing, Styling &amp; Colouring</a>
+        <a href="#braids">Braids, Pony &amp; Locs</a>
+        <a href="#wigs">Wig Making</a>
+        <a href="#nails">Nails &amp; Pedicure</a>
+        <a href="#content">Phone Photography, Videography &amp; Editing</a>
+      </nav>
+    </div>
+  </div>
+
+  <section class="section-padding" style="padding-top: 1rem;">
+    <div class="container">
+
+      <article class="course-detail" id="makeup">
+        <div class="course-detail-media reveal-left">
+          <img src="https://images.pexels.com/photos/6953600/pexels-photo-6953600.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Smiling woman applying eyeshadow with a brush" loading="lazy" />
+        </div>
+        <div class="course-detail-body reveal-right">
+          <span class="course-detail-num">01</span>
+          <h2>Makeup</h2>
+          <p class="lead">Learn makeup from skin preparation to the finishing touch. You will create looks for everyday wear, parties, weddings and photoshoots on every skin tone.</p>
+          <span class="detail-label">What You Will Learn</span>
+          <ul class="check-list">
+              <li>Skin preparation &amp; priming</li>
+              <li>Colour matching for every skin tone</li>
+              <li>Foundation, concealing &amp; setting</li>
+              <li>Contouring &amp; highlighting</li>
+              <li>Brows, eyeshadow &amp; lashes</li>
+              <li>Soft glam, bridal &amp; traditional wedding looks</li>
+              <li>Photoshoot &amp; event makeup</li>
+              <li>Long-wear makeup for hot, humid weather</li>
+          </ul>
+          <div class="detail-meta">
+            <div><strong>Who It's For</strong>Beginners, aspiring makeup artists and anyone who wants to do professional makeup for themselves or clients.</div>
+            <div><strong>Fees &amp; Duration</strong>Call or WhatsApp us for current fees, class times and start dates.</div>
+          </div>
+          <div class="btn-row">
+            <a href="admissions.html?course=Makeup&amp;interest=Training#register" class="btn btn-primary">Register <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="https://wa.me/233245078869?text=Hello%20ElizMakeover%2C%20I%20would%20like%20to%20know%20the%20fees%20and%20duration%20for%20the%20Makeup%20training." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="course-detail" id="hair">
+        <div class="course-detail-media reveal-left">
+          <img src="https://images.pexels.com/photos/10013272/pexels-photo-10013272.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Portrait of a woman with long box braids" loading="lazy" />
+        </div>
+        <div class="course-detail-body reveal-right">
+          <span class="course-detail-num">02</span>
+          <h2>Hair Dressing, Styling &amp; Colouring</h2>
+          <p class="lead">Learn the full salon routine: washing, treating, setting, styling and colouring. You will also learn to care for natural and relaxed hair.</p>
+          <span class="detail-label">What You Will Learn</span>
+          <ul class="check-list">
+              <li>Hair &amp; scalp analysis</li>
+              <li>Washing, conditioning &amp; treatments</li>
+              <li>Relaxing &amp; retouching</li>
+              <li>Blow-drying &amp; silk press</li>
+              <li>Setting, curling &amp; updos</li>
+              <li>Hair colouring &amp; colour safety</li>
+              <li>Product knowledge</li>
+              <li>Salon hygiene &amp; client care</li>
+          </ul>
+          <div class="detail-meta">
+            <div><strong>Who It's For</strong>Anyone who wants to work in a salon or open their own.</div>
+            <div><strong>Fees &amp; Duration</strong>Call or WhatsApp us for current fees, class times and start dates.</div>
+          </div>
+          <div class="btn-row">
+            <a href="admissions.html?course=Hair%20Dressing%2C%20Styling%20%26%20Colouring&amp;interest=Training#register" class="btn btn-primary">Register <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="https://wa.me/233245078869?text=Hello%20ElizMakeover%2C%20I%20would%20like%20to%20know%20the%20fees%20and%20duration%20for%20the%20Hair%20Dressing%2C%20Styling%20%26%20Colouring%20training." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="course-detail" id="braids">
+        <div class="course-detail-media reveal-left">
+          <img src="https://images.pexels.com/photos/28635266/pexels-photo-28635266.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Model with long braids, photographed in Kumasi, Ghana" loading="lazy" />
+        </div>
+        <div class="course-detail-body reveal-right">
+          <span class="course-detail-num">03</span>
+          <h2>All Types of Braids, Pony &amp; Locs</h2>
+          <p class="lead">Learn to braid neatly and quickly, which is one of the most in-demand skills in Ghana. The course covers all types of braids, pony styles, loc installation and loc maintenance.</p>
+          <span class="detail-label">What You Will Learn</span>
+          <ul class="check-list">
+              <li>Clean sectioning &amp; parting</li>
+              <li>Knotless &amp; box braids</li>
+              <li>Ghana weaving, cornrows &amp; feed-ins</li>
+              <li>Twists &amp; crochet styles</li>
+              <li>Pony styles</li>
+              <li>Loc installation</li>
+              <li>Loc retwist &amp; maintenance</li>
+              <li>Speed, tension &amp; scalp care</li>
+          </ul>
+          <div class="detail-meta">
+            <div><strong>Who It's For</strong>Beginners, and braiders who want to work faster and add new styles.</div>
+            <div><strong>Fees &amp; Duration</strong>Call or WhatsApp us for current fees, class times and start dates.</div>
+          </div>
+          <div class="btn-row">
+            <a href="admissions.html?course=Braids%2C%20Pony%20%26%20Locs&amp;interest=Training#register" class="btn btn-primary">Register <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="https://wa.me/233245078869?text=Hello%20ElizMakeover%2C%20I%20would%20like%20to%20know%20the%20fees%20and%20duration%20for%20the%20Braids%2C%20Pony%20%26%20Locs%20training." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="course-detail" id="wigs">
+        <div class="course-detail-media reveal-left">
+          <img src="https://images.pexels.com/photos/15868320/pexels-photo-15868320.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman holding hair bundles and wigs" loading="lazy" />
+        </div>
+        <div class="course-detail-body reveal-right">
+          <span class="course-detail-num">04</span>
+          <h2>Wig Making</h2>
+          <p class="lead">Make custom wigs from start to finish, then install and style them. Wigs are a product you can sell, and clients come back for installs and revamps.</p>
+          <span class="detail-label">What You Will Learn</span>
+          <ul class="check-list">
+              <li>Head measurement</li>
+              <li>Cap construction</li>
+              <li>Closures &amp; frontals</li>
+              <li>Ventilating &amp; plucking</li>
+              <li>Bleaching knots &amp; customising</li>
+              <li>Wig installation</li>
+              <li>Styling, curling &amp; revamping</li>
+              <li>Pricing &amp; selling units</li>
+          </ul>
+          <div class="detail-meta">
+            <div><strong>Who It's For</strong>Anyone who wants to make and sell wigs or offer wig installs.</div>
+            <div><strong>Fees &amp; Duration</strong>Call or WhatsApp us for current fees, class times and start dates.</div>
+          </div>
+          <div class="btn-row">
+            <a href="admissions.html?course=Wig%20Making&amp;interest=Training#register" class="btn btn-primary">Register <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="https://wa.me/233245078869?text=Hello%20ElizMakeover%2C%20I%20would%20like%20to%20know%20the%20fees%20and%20duration%20for%20the%20Wig%20Making%20training." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="course-detail" id="nails">
+        <div class="course-detail-media reveal-left">
+          <img src="https://images.pexels.com/photos/31058594/pexels-photo-31058594.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Manicured hands with beads and jewellery on kente cloth" loading="lazy" />
+        </div>
+        <div class="course-detail-body reveal-right">
+          <span class="course-detail-num">05</span>
+          <h2>Nails &amp; Pedicure</h2>
+          <p class="lead">Learn neat, hygienic nail and foot care, including manicure, acrylic, gel, nail art and pedicure.</p>
+          <span class="detail-label">What You Will Learn</span>
+          <ul class="check-list">
+              <li>Nail prep &amp; cuticle care</li>
+              <li>Shaping &amp; filing</li>
+              <li>Acrylic application</li>
+              <li>Gel polish &amp; extensions</li>
+              <li>Nail art &amp; design</li>
+              <li>Pedicure &amp; foot care</li>
+              <li>Tool sterilisation &amp; hygiene</li>
+              <li>Removal &amp; nail health</li>
+          </ul>
+          <div class="detail-meta">
+            <div><strong>Who It's For</strong>Beginners and anyone who wants to work as a nail technician.</div>
+            <div><strong>Fees &amp; Duration</strong>Call or WhatsApp us for current fees, class times and start dates.</div>
+          </div>
+          <div class="btn-row">
+            <a href="admissions.html?course=Nails%20%26%20Pedicure&amp;interest=Training#register" class="btn btn-primary">Register <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="https://wa.me/233245078869?text=Hello%20ElizMakeover%2C%20I%20would%20like%20to%20know%20the%20fees%20and%20duration%20for%20the%20Nails%20%26%20Pedicure%20training." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </article>
+      <article class="course-detail" id="content">
+        <div class="course-detail-media reveal-left">
+          <img src="https://images.pexels.com/photos/17794190/pexels-photo-17794190.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Woman taking a photo of herself with a smartphone" loading="lazy" />
+        </div>
+        <div class="course-detail-body reveal-right">
+          <span class="course-detail-num">06</span>
+          <h2>Phone Photography, Videography &amp; Editing</h2>
+          <p class="lead">Use only your smartphone to create professional photos and videos. Show your work, promote a business and get clients on TikTok, Instagram and WhatsApp.</p>
+          <span class="detail-label">What You Will Learn</span>
+          <ul class="check-list">
+              <li>Phone camera settings</li>
+              <li>Lighting with ring lights &amp; daylight</li>
+              <li>Posing &amp; composition</li>
+              <li>Before/after &amp; product shots</li>
+              <li>Shooting short videos &amp; reels</li>
+              <li>Editing photos on your phone</li>
+              <li>Editing videos with captions &amp; music</li>
+              <li>Posting for TikTok, Instagram &amp; WhatsApp</li>
+          </ul>
+          <div class="detail-meta">
+            <div><strong>Who It's For</strong>Beauty professionals, small business owners and aspiring content creators.</div>
+            <div><strong>Fees &amp; Duration</strong>Call or WhatsApp us for current fees, class times and start dates.</div>
+          </div>
+          <div class="btn-row">
+            <a href="admissions.html?course=Phone%20Photography%2C%20Videography%20%26%20Editing&amp;interest=Training#register" class="btn btn-primary">Register <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+            <a href="https://wa.me/233245078869?text=Hello%20ElizMakeover%2C%20I%20would%20like%20to%20know%20the%20fees%20and%20duration%20for%20the%20Phone%20Photography%2C%20Videography%20%26%20Editing%20training." target="_blank" rel="noopener noreferrer" class="btn btn-outline">Ask on WhatsApp</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="section-padding" style="background: var(--cream);">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-tag" style="justify-content: center;">Every Programme Includes</span>
+        <h2 class="section-title">More Than Technique</h2>
+        <p class="section-subtitle mx-auto">Whatever skill you choose, we prepare you to work with real clients.</p>
+      </div>
+      <div class="includes-grid reveal">
+        <div><h4>Practice on Models</h4><p>You learn by doing on real people, not just by watching demonstrations.</p></div>
+        <div><h4>Personal Guidance</h4><p>Your trainer corrects your technique until you get it right.</p></div>
+        <div><h4>Hygiene &amp; Client Care</h4><p>Learn safe practice and how to keep clients coming back.</p></div>
+        <div><h4>Getting Clients</h4><p>Tips on photographing your work, pricing and promoting yourself.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       CTA
+       ============================================================ -->
+  <section class="final-cta">
+    <div class="final-cta-bg">
+      <img src="https://images.pexels.com/photos/10013307/pexels-photo-10013307.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" loading="lazy" />
+    </div>
+    <div class="final-cta-overlay"></div>
+    <div class="container final-cta-content reveal">
+      <span class="section-tag" style="color: var(--champagne); justify-content: center;">Begin Your Journey</span>
+      <h2 class="section-title">Not Sure Which Course Is Right for You?</h2>
+      <p>Tell us your goals and we will help you choose. Beginners are welcome.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;">
+        <a href="admissions.html#register" class="btn btn-gold">Start Registration <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        <a href="tel:+233245078869" class="btn btn-outline-light">Call 024 507 8869</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FIND US (map)
+       ============================================================ -->
+  <section class="map-band" aria-labelledby="findUsTitle">
+    <div class="container map-band-grid">
+      <div class="map-band-text reveal">
+        <span class="section-tag">Find Us</span>
+        <h2 class="section-title" id="findUsTitle">Visit the Studio</h2>
+        <p class="map-band-address">12 Doris A. Obodai Ave, Tantra Hill<br />Achimota, Accra, Ghana</p>
+        <p class="map-band-note">Call or WhatsApp <a href="tel:+233245078869">024 507 8869</a> before you come, and we will guide you in.</p>
+        <div class="btn-row">
+          <a href="https://www.google.com/maps/dir/?api=1&amp;destination=5.638961%2C-0.262075" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Get Directions</a>
+          <a href="tel:+233245078869" class="btn btn-outline">Call Us</a>
+        </div>
+      </div>
+      <div class="map-band-map reveal">
+        <iframe src="https://maps.google.com/maps?q=5.638961%2C-0.262075&amp;z=17&amp;hl=en&amp;output=embed" title="Map showing ElizMakeover Academy, Tantra Hill, Achimota, Accra" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <span class="logo-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span class="logo-word">Eliz</span>
+            <span class="logo-tag">Makeover</span>
+          </a>
+          <p>
+            Beauty academy and studio at Tantra Hill, Achimota, Accra. We offer makeup, hair, braids, wig making, locs, nails, pedicure, phone photography, videography and editing, plus quality beauty products.
+          </p>
+          <div class="footer-socials">
+            <a href="https://www.tiktok.com/@eliz_makeover" aria-label="TikTok @eliz_makeover" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5" /></svg></a>
+            <a href="https://www.facebook.com/EMo11.15" aria-label="Facebook @elizmakeover" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg></a>
+            <a href="https://wa.me/233245078869" aria-label="WhatsApp 024 507 8869" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Explore</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="courses.html">Courses</a>
+            <a href="services.html">Services &amp; Booking</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="admissions.html">Admissions</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+
+        <div>
+          <h4>Courses</h4>
+          <div class="footer-links">
+            <a href="courses.html#makeup">Makeup</a>
+            <a href="courses.html#hair">Hair Dressing, Styling &amp; Colouring</a>
+            <a href="courses.html#braids">Braids, Pony &amp; Locs</a>
+            <a href="courses.html#wigs">Wig Making</a>
+            <a href="courses.html#nails">Nails &amp; Pedicure</a>
+            <a href="courses.html#content">Phone Photography, Videography &amp; Editing</a>
+          </div>
+        </div>
+
+        <div class="footer-contact">
+          <h4>Contact</h4>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+            <span><a href="tel:+233302446641">030 244 6641</a><br /><a href="tel:+233245078869">024 507 8869</a></span>
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" /></svg>
+            <span><a href="https://wa.me/233245078869" target="_blank" rel="noopener noreferrer">WhatsApp 024 507 8869</a></span>
+          </p>
+          <p>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>
+            <span><a href="https://www.google.com/maps/search/?api=1&amp;query=5.638961%2C-0.262075" target="_blank" rel="noopener noreferrer">12 Doris A. Obodai Ave,<br />Tantra Hill, Achimota, Accra</a></span>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> ElizMakeover. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="admissions.html#register">Register Now</a>
+          <a href="services.html">Book a Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/233245078869?text=Hello%20ElizMakeover%2C%20I%27d%20like%20to%20make%20an%20enquiry." class="wa-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with ElizMakeover on WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+  </a>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

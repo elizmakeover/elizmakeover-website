@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" role="img" aria-label="Eliz Makeover">
+  <circle cx="150" cy="150" r="150" fill="#5C1A48"/>
+  <circle cx="119" cy="92" r="11" fill="#E2B48F"/>
+  <circle cx="150" cy="92" r="11" fill="#C2185B"/>
+  <circle cx="181" cy="92" r="11" fill="#FFFFFF"/>
+  <g fill="#FFFFFF">
+    <rect x="121" y="117" width="13" height="102"/>
+    <rect x="121" y="117" width="59" height="12"/>
+    <rect x="121" y="162" width="53" height="12"/>
+    <rect x="121" y="207" width="59" height="12"/>
+  </g>
+</svg>
