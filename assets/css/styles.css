@@ -2446,6 +2446,45 @@ textarea.form-control {
   margin-bottom: 1.4rem;
 }
 .founder-section .btn-row { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 2rem; }
+#founder { scroll-margin-top: 80px; }
+.founder-quote {
+  margin: 1.8rem 0 0;
+  padding: 1.1rem 0 1.1rem 1.5rem;
+  border-left: 3px solid var(--gold-deep);
+}
+.founder-quote p {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.3rem !important;
+  line-height: 1.5 !important;
+  color: var(--espresso) !important;
+  margin: 0 0 0.6rem;
+}
+.founder-quote cite {
+  font-style: normal;
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+}
+.final-cta-content .cta-tagline {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: clamp(1.25rem, 2.2vw, 1.6rem);
+  color: var(--champagne);
+  line-height: 1.35;
+  max-width: 44rem;
+  margin: -0.4rem auto 1.2rem;
+}
+.intro-links { display: flex; flex-wrap: wrap; gap: 0.8rem 2.2rem; margin-top: 2rem; }
+.footer-brand .footer-tagline {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--champagne);
+  margin-top: -0.4rem;
+}
 .split-img img {
   width: 100%;
   height: 520px;
@@ -3318,4 +3357,23 @@ img, iframe, video { max-width: 100%; }
 }
 @media (max-width: 420px) {
   .fee-grid { grid-template-columns: 1fr; }
+}
+
+/* Home hero: real eye-glam close-up as the background */
+@media (min-width: 1025px) {
+  .hero#home .hero-bg {
+    left: auto;
+    width: min(54%, 92vh);
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 32%);
+    mask-image: linear-gradient(to right, transparent 0%, #000 32%);
+  }
+  .hero#home .hero-bg img { object-position: center 96%; opacity: 1; }
+  .hero#home .hero-overlay {
+    background:
+      linear-gradient(100deg, rgba(35, 35, 38, 0.92) 0%, rgba(35, 35, 38, 0.55) 45%, rgba(35, 35, 38, 0.1) 100%),
+      linear-gradient(to top, rgba(35, 35, 38, 0.55) 0%, transparent 35%);
+  }
+}
+@media (max-width: 1024px) {
+  .hero#home .hero-bg img { object-position: center 40%; }
 }
