@@ -54,15 +54,36 @@
   /* ---------- LIGHTBOX ---------- */
   var lightbox = $('#lightbox');
   var lightboxImg = $('#lightboxImg');
+  var lightboxVideo = $('#lightboxVideo');
   var lightboxClose = $('#lightboxClose');
   var lastFocused = null;
+
+  function stopLightboxVideo() {
+    if (!lightboxVideo) return;
+    lightboxVideo.pause();
+    lightboxVideo.removeAttribute('src');
+    lightboxVideo.load();
+  }
 
   function openLightbox(item) {
     if (!lightbox) return;
     lastFocused = document.activeElement;
-    var img = $('img', item);
-    lightboxImg.src = item.getAttribute('data-src') || (img && img.src);
-    lightboxImg.alt = img ? img.alt : 'Gallery preview';
+    var videoSrc = item.getAttribute('data-video');
+    if (videoSrc && lightboxVideo) {
+      var tileVideo = $('video', item);
+      lightboxImg.hidden = true;
+      lightboxVideo.hidden = false;
+      lightboxVideo.poster = tileVideo ? tileVideo.getAttribute('poster') : '';
+      lightboxVideo.src = videoSrc;
+      var p = lightboxVideo.play();
+      if (p && p.catch) p.catch(function () {});
+    } else {
+      var img = $('img', item);
+      if (lightboxVideo) { stopLightboxVideo(); lightboxVideo.hidden = true; }
+      lightboxImg.hidden = false;
+      lightboxImg.src = item.getAttribute('data-src') || (img && img.src);
+      lightboxImg.alt = img ? img.alt : 'Gallery preview';
+    }
     lightbox.classList.add('open');
     document.body.style.overflow = 'hidden';
     lightboxClose.focus();
@@ -72,9 +93,22 @@
     if (!lightbox) return;
     lightbox.classList.remove('open');
     document.body.style.overflow = '';
+    stopLightboxVideo();
     setTimeout(function () { lightboxImg.src = ''; }, 400);
     if (lastFocused) lastFocused.focus();
   }
+
+  /* Video tiles: preview on hover (desktop); click opens the player */
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  $$('.gallery-video').forEach(function (item) {
+    var v = $('video', item);
+    if (!v || reduceMotion) return;
+    item.addEventListener('mouseenter', function () {
+      var p = v.play();
+      if (p && p.catch) p.catch(function () {});
+    });
+    item.addEventListener('mouseleave', function () { v.pause(); });
+  });
 
   if (lightbox) {
     $$('.gallery-item').forEach(function (item) {
